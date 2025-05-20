@@ -23,7 +23,7 @@ Common pitfalls:
 Click and drag on the screenshot to draw a red rectangle. This rectangle should cover the floor time, the time label to the left, and the update label to the right. If your screenshot doesn't have the update label, you will have to guess.
 ![imageCropGuide](https://github.com/user-attachments/assets/fc50ea50-9924-4f11-8898-9af804efd553)
 
-When your satisified with your rectangle, press the 'Confirm' button. If you get an error popup ensure the preview window didn't change names or close.
+When you're satisified with your rectangle, press the 'Confirm' button. If you get an error popup ensure the preview window didn't change names or close.
 
 ## After Calibration
 To ensure time is logged properly from this point onwards, you will need to ensure the following:
