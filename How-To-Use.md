@@ -1,5 +1,4 @@
-# How To Use
-## Calibration
+# Calibration
 ### Preparation
 For PRL_SPLT to properly record your times, you will need the following:
 - A capture card plugged into your game console and computer.
@@ -25,7 +24,7 @@ Click and drag on the screenshot to draw a red rectangle. This rectangle should 
 
 When you're satisified with your rectangle, press the 'Confirm' button. If you get an error popup ensure the preview window didn't change names or close.
 
-## After Calibration
+# After Calibration
 To ensure time is logged properly from this point onwards, you will need to ensure the following:
 - The preview window must be open at all times
 - The preview window cannot be resized or moved
