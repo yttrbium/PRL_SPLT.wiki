@@ -6,7 +6,7 @@
 
 ### **Code Documentation**
 
-### [main.py](https://github.com/yttrbium/PRL_SPLT/wiki)
+### [main.py](https://github.com/yttrbium/PRL_SPLT/wiki/main.py)
 * [MyApp Class](https://github.com/yttrbium/PRL_SPLT/wiki/main.py#myapp)
 
 ### [timerUI.py](https://github.com/yttrbium/PRL_SPLT/wiki/timerUI.py)
