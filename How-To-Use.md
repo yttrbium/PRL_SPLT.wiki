@@ -27,7 +27,7 @@ When you're satisified with your rectangle, press the 'Confirm' button. If you g
 # After Calibration
 To ensure time is logged properly from this point onwards, you will need to ensure the following:
 - The preview window must be open at all times
-- The preview window cannot be resized or moved
+- The preview window cannot be resized (All Versions) or moved (Prerelease Build 1 Only)
 - The part of the preview window where the floor time displays must be visible on your screen at all times
 
 Click the 'Start' button to start logging time. It may take a few seconds to actually start logging so ensure this button is clicked before the point in your run where you enter floor 1. To start a new run, click the 'Reset' button then the 'Start' button.
